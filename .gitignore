@@ -1,0 +1,19 @@
+# Data files (too large for git)
+data/
+powerbi_data/
+
+# Output directories
+spark_etl/output/
+output/
+
+# IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Excel
+*.xlsx
